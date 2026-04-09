@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <!--    main view group-->
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#448AFF"
+        android:orientation="vertical"
+        tools:context=".MainActivity">
+        <!--        text view-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Health and wellness"
+            android:textSize="30sp"
+            android:textColor="#ffffff"
+            android:padding="20dp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:layout_marginTop="30dp"/>
+        <!--        image view-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/image2"
+            android:layout_margin="10dp"
+            android:scaleType="fitCenter"/>
+        <!--        button view-->
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Healthy recipes"
+            android:layout_margin="10dp"
+            android:id="@+id/healthy_recipes"
+            android:background="@color/cardview_dark_background"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nutrition Advice"
+            android:layout_margin="10dp"
+            android:id="@+id/nutrion_advice"
+            android:background="@color/cardview_dark_background"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Meditation"
+            android:layout_margin="10dp"
+            android:id="@+id/meditation"
+            android:background="@color/cardview_dark_background"/>
+        <!--        image view-->
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/image3" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hydration Alert"
+            android:layout_margin="10dp"
+            android:id="@+id/hydration_alert"
+            android:background="@color/cardview_dark_background"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="start exercise"
+            android:layout_margin="10dp"
+            android:id="@+id/start_exercise"
+            android:background="@color/cardview_dark_background"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Daily Motivation"
+            android:layout_margin="10dp"
+            android:id="@+id/daily_motivation"
+            android:background="@color/cardview_dark_background"/>
+
+<!--        banner ad view-->
+        <com.google.android.gms.ads.AdView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/adview"
+            app:adSize="BANNER"
+            app:adUnitId=" ca-app-pub-3940256099942544/6300978111"/>
+
+
+
+
+
+
+
+
+
+
+    </LinearLayout>
+</ScrollView>
